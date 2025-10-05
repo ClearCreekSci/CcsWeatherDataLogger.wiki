@@ -4,4 +4,4 @@ Welcome to the CcsWeatherDataLogger wiki!
 
 
 
-[CCS Weather Data Logger Bill of Materials](WeatherDataLoggerBillOfMaterials)
+[CCS Weather Data Logger Raspberry Pi Setup](WeatherDataLoggerRaspberryPiSetup)
