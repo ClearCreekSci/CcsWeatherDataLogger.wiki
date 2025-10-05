@@ -4,4 +4,4 @@ Welcome to the CcsWeatherDataLogger wiki!
 
 
 
-[CCS Weather Data Logger Raspberry Pi Setup on Debian](WeatherDataLoggerRaspberryPiSetupOnDebian)
+[CCS Weather Data Logger Raspberry Pi Setup on Other Linux](WeatherDataLoggerRaspberryPiSetupOnOtherLinux)
