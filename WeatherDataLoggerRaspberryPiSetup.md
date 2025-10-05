@@ -2,7 +2,7 @@
 
 # Setting up a Raspberry Pi Zero W or Raspberry Pi Zero W 2 for the Weather Data Logger
 
-Once you have purchased the items on the [bill of materials](https://github.com/ClearCreekSci/WikiBase/wiki/wiki-weatherlogger-bill-of-materials), you will need to install an operating system on an SD card and set some configuration options. To do so, you need some additional equipment that you probably already own as shown in the next section.
+Once you have purchased the items on the [bill of materials](WeatherDataLoggerBillOfMaterials), you will need to install an operating system on an SD card and set some configuration options. To do so, you need some additional equipment that you probably already own as shown in the next section.
 
 ## Additional Equipment
 
