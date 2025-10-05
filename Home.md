@@ -4,4 +4,4 @@ Welcome to the CcsWeatherDataLogger wiki!
 
 
 
-[CCS Weather Data Logger Wiring Diagram](WeatherDataLoggerWiringDiagram)
+[CCS Weather Data Logger Raspberry Pi Setup on Windows](WeatherDataLoggerRaspberryPiSetupOnWindows)
