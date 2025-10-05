@@ -4,4 +4,4 @@ Welcome to the CcsWeatherDataLogger wiki!
 
 
 
-[CCS Weather Data Logger Raspberry Pi Setup on Windows](WeatherDataLoggerRaspberryPiSetupOnWindows)
+[CCS Weather Data Logger Raspberry Pi Setup on Apple](WeatherDataLoggerRaspberryPiSetupOnApple)
