@@ -1,3 +1,5 @@
+<-- [Back to Weather Data Logger Raspberry Pi Setup](WeatherDataLoggerRaspberryPiSetup)
+
 # Installing the Raspberry Pi operating system using Debian Package Management Tools (includes Debian, Ubuntu etc.)
 
 You will use your Debian-based computer to download an operating system image and write it to the micro SD card.
@@ -30,3 +32,4 @@ Before completing the following steps, insert the micro SD card into the USB ada
 
 Once the operating system is written to the micro SD card, remove it from the PC and insert it into the Raspberry Pi. Congratulations! Your Raspberry Pi is now ready to install the Clear Creek Scientific software of your choice.
 
+<-- [Back to Weather Data Logger Raspberry Pi Setup](WeatherDataLoggerRaspberryPiSetup)
