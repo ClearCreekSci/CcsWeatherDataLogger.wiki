@@ -1,3 +1,5 @@
+<-- [Back to Weather Data Logger Raspberry Pi Setup](WeatherDataLoggerRaspberryPiSetup)
+
 # Installing the Raspberry Pi operating system using a Linux distribution without Debian Package Management Tools
 
 You will use your Linux-based computer to download an operating system image and write it to the micro SD card.
@@ -99,3 +101,4 @@ You should see output similar to the following:
 
 Make a note of the IP (inet) address under wlan0. In the example above, the IP address is `192.168.200.67`. Your address will most likely be different. You will need this address later when connecting to the Raspberry Pi with ssh. Congratulations! Your Raspberry Pi is now ready to install the Clear Creek Scientific software of your choice.
 
+<-- [Back to Weather Data Logger Raspberry Pi Setup](WeatherDataLoggerRaspberryPiSetup)
