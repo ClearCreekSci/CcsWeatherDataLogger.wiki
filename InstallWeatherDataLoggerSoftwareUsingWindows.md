@@ -1,3 +1,6 @@
+<-- [Back to Weather Data Logger Project](https://github.com/ClearCreekSci/CcsWeatherDataLogger)
+
+
 # Installing the CCS Weather Data Logger onto the Raspberry Pi using a Windows Installation Computer
 
 Windows doesn't come with a built-in SSH client, so one needs to be installed. We suggest either downloading and installing [Putty](https://www.putty.org/) or activating the Windows Subsytem for Linux (WSL) to use the native SSH client contained therein.
