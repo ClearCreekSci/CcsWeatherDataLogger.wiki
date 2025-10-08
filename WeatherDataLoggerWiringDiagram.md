@@ -55,7 +55,7 @@ The two diagrams below indicate how the pins on the Raspberry Pi Zero should be 
 ```
 
 
-### With female-to-female jumper wires
+### With jumper wires (female to female or soldered if not using headers)
 ```
          +---------------------------------------+
          |               BME280                  |
