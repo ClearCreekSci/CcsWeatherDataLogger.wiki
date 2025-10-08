@@ -24,7 +24,7 @@ where `<user name>` is the user name you previously chose when setting up the Ra
 
 ## Installing the CCS Weather Data Logger Software on the Raspberry Pi
 
-Once the above requirements have been met, do the following on the installation computer:
+Once you have successfully installed an SSH client, do the following on the installation computer:
 
 ### Downloading the Weather Data Logger Code
 
