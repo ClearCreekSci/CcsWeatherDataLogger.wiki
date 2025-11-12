@@ -25,8 +25,7 @@ After configuring the DHCP server on your wifi access point, you can setup a sta
 Once you have configured the data logger, you can connect to the web server with a web browser on any device connected to your wifi access point's subnet. To do so, use the http protocol and specify the data logger's IP address and port 5000 as follows:
 http://<data logger IP address>:5000
 
-It is important you don't put an "s" on the end of http because the data logger doesn't support encrypted connections. As a concrete example, if your data logger has the address "192.168.1.20", you can open Firefox on a desktop connected to your wifi, and then type the following in the search bar:
-`http://192.168.1.20:5000`
+It is important you don't put an "s" on the end of http because the data logger doesn't support encrypted connections. As a concrete example, if your data logger has the address "192.168.1.20", you can open Firefox on a desktop connected to your wifi, and then type the following in the search bar: `http://192.168.1.20:5000` to see your data logger output.
 
 # Data Logger Web Interface
   * image
