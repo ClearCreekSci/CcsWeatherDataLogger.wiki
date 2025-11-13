@@ -12,7 +12,7 @@ You will use your Apple computer to download an operating system image and write
 
 ## Install the Operating System on the micro SD card
 
-Before completing the following steps, insert the micro SD card into the appropriate adapter for you PC and insert the adapter into a free slot on the computer. Then do the following inside the running Imager application:
+Before completing the following steps, insert the micro SD card into the appropriate adapter for you computer and insert the adapter into a free slot on the computer. Then do the following inside the running Imager application:
 
 * Select either "Raspberry Pi Zero" or "Raspberry Pi Zero 2" for the Raspberry Pi Device, depending on which version of the board you purchased. The version is printed on the underside of the board if you don't know which one you have.
 * Under "Operating System", select "Raspberry Pi OS (other) and then select "Raspberry Pi OS Lite (32-bit)".
@@ -30,7 +30,7 @@ Before completing the following steps, insert the micro SD card into the appropr
 * Click "YES" to apply the OS customisation changes.
 * Click "YES" to continue and allow the operating system to be installed on the card.
 
-Once the operating system is written to the micro SD card, remove it from the PC and insert it into the Raspberry Pi. Connect your keyboard, monitor and power supply to the Raspberry Pi and watch it boot. At the login prompt, enter the username and password that you previously configured. You should now see a command prompt, ready to run commands you type into the Pi. Congratulations! Your Raspberry Pi is now ready to install the Clear Creek Scientific software of your choice.
+Once the operating system is written to the micro SD card, remove it from the computer and insert it into the Raspberry Pi. Connect your keyboard, monitor and power supply to the Raspberry Pi and watch it boot. At the login prompt, enter the username and password that you previously configured. You should now see a command prompt, ready to run commands you type into the Pi. Congratulations! Your Raspberry Pi is now ready to install the Clear Creek Scientific software of your choice.
 
 
 <-- [Back to Weather Data Logger Raspberry Pi Setup](WeatherDataLoggerRaspberryPiSetup)
