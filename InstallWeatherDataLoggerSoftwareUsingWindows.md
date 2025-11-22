@@ -17,9 +17,13 @@ Windows doesn't come with a built-in SSH client, so one needs to be installed. W
 * In a command prompt, run the command: `wsl`
 * To connect to the Raspberry Pi, run the following in the WSL command window:
 
-`> ssh <user name>@<ip address>`
+`ssh <user name>@<ip address>`
 
-where `<user name>` is the user name you previously chose when setting up the Raspberry Pi, and `<ip address>` is the ip address you recorded when setting up the Raspberry Pi. You will be prompted to enter the password you selected for the Raspberry Pi. Once you successfully log in, the commands you type will run on the Raspberry Pi. Type `exit` to return to the WSL prompt on your computer.
+where `<user name>` is the user name you previously chose when setting up the Raspberry Pi, and `<ip address>` is the ip address you recorded when setting up the Raspberry Pi. For example, if you chose "user" as your username and your ip address was 192.168.1.23, you would type the following:
+
+`ssh user@192.168.1.23`
+
+You will be prompted to enter the password you selected for the Raspberry Pi. Once you successfully log in, the commands you type will run on the Raspberry Pi. Type `exit` to return to the WSL prompt on your computer.
 
 
 ## Installing the CCS Weather Data Logger Software on the Raspberry Pi
@@ -39,7 +43,9 @@ Use some version of scp (secure copy) to move files from the installation comput
 
 #### Copying Files Using PuTTY
 
-* On the installation computer, open a command prompt and navigate to the folder where you downloaded the weather station software. Change to the "software" folder. Use pscp.exe to copy the following files to the your Raspberry Pi user's home directory. You will need to know the directory where PuTTY is installed. This example assumes the default installation directory. In the example commands shown, replace `<username for Pi>` with the username you previously chose for the Raspberry Pi. Replace `<IP address for Pi>` with the IP address you recorded when setting up the Raspberry Pi. After running each command, you will be asked for the password for the Raspberry Pi. 
+* On the installation computer, open a command prompt and navigate to the folder where you downloaded the weather station software. Change to the "software" folder. Use pscp.exe to copy the following files to the your Raspberry Pi user's home directory. You will need to know the directory where PuTTY is installed. This example assumes the default installation directory. In the example commands shown, replace `<username for PI>` with the username you previously chose for the Raspberry Pi. Replace `<IP address for PI>` with the IP address you recorded when setting up the Raspberry Pi. For example, if you chose "user" as your username and your IP address was 192.168.1.23, the first command below would be: `"C:\Program Files\PuTTY\pscp.exe" install_CcsWeatherDataLogger.sh user@192.168.1.23:/home/<username for Pi>`
+
+After running each command, you will be asked for the password for the Raspberry Pi. 
   * `"C:\Program Files\PuTTY\pscp.exe" install_CcsWeatherDataLogger.sh <username for Pi>@<IP address for Pi>:/home/<username for Pi>`
   * `"C:\Program Files\PuTTY\pscp.exe" DataLogger_Install_Bundle_v1.zip <username for Pi>@<IP address for Pi>:/home/<username for Pi>`
   * `"C:\Program Files\PuTTY\pscp.exe" install_CcsWeatherDataServer.sh <username for Pi>@<IP address for Pi>:/home/<username for Pi>`
