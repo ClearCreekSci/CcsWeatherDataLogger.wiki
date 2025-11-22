@@ -6,7 +6,7 @@
 Most Linux distributions come with an ssh client already installed. Run the following command to connect to the
 Raspberry Pi:
 
-`> ssh <user name>@<ip address>`
+`ssh <user name>@<ip address>`
 
 where `<user name>` is the user name you previously chose when setting up the Raspberry Pi, and `<ip address>` is the ip address you recorded when setting up the Raspberry Pi. For example, if you chose "user" as your username and your ip address was 192.168.1.23, you would type the following:
 
