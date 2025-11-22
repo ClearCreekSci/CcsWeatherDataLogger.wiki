@@ -30,10 +30,10 @@ Once you have SSH running, do the following on the installation computer:
 Use some version of scp (secure copy) to move files from the installation computer to the Raspberry Pi.
 
 * On the installation computer, open a command prompt and navigate to the directory where you downloaded the weather station software. Change to the "software" directory. Use the scp command to copy the following files to your Raspberry Pi user's home directory. In the example commands shown, replace `<username for Pi>` with the username you previously chose for the Raspberry Pi. Replace `<IP address for Pi>` with the IP address you recorded when setting up the Raspberry Pi. After running each command, you will be asked for the password for the Raspberry Pi.
-  * `scp install_CcsWeatherDataLogger.sh pi@<IP address for PI>:/home/<username for Pi>`
-  * `scp v1.0.0_CcsWeatherDataLogger_Install_Bundle.zip pi@<IP address for PI:/home/<username for Pi>`
-  * `scp install_CcsWeatherDataServer.sh pi@<IP address for PI>:/home/<username for Pi>`
-  * `scp v1.0.0_CcsWeatherDataServer_Install_Bundle.zip pi@<IP address for PI:/home/<username for Pi>`
+  * `scp install_CcsWeatherDataLogger.sh <username for PI>@<IP address for PI>:/home/<username for Pi>`
+  * `scp DataLogger_Install_Bundle_v1.zip <username for PI>@<IP address for PI>:/home/<username for Pi>`
+  * `scp install_CcsWeatherDataServer.sh <username for PI>@<IP address for PI>:/home/<username for Pi>`
+  * `scp DataServer_Install_Bundle_v1.zip <username for PI>@<IP address for PI>:/home/<username for Pi>`
 
 
 ## Running the Installation Script
@@ -44,8 +44,8 @@ The last step is to run the installation script on the Raspberry Pi which will c
 
 If you have a keyboard and monitor connected to the Raspberry Pi, navigate to your user's home directory and run the following, one after the other:
 
-* `sudo install_CcsWeatherDataLogger.sh v1.0.0_CcsWeatherDataLogger_Install_Bundle.zip`
-* `sudo install_CcsWeatherDataLogger.sh v1.0.0_CcsWeatherDataServer_Install_Bundle.zip`
+* `sudo install_CcsWeatherDataLogger.sh DataLogger_Install_Bundle_v1.zip`
+* `sudo install_CcsWeatherDataLogger.sh DataServer_Install_Bundle_v1.zip`
 
 After each script runs, you should see a message indicating successful installation.
 
@@ -54,8 +54,8 @@ After each script runs, you should see a message indicating successful installat
 * On the installation computer, use SSH to connect to the Raspberry PI (you'll be asked for the password):
   * `ssh <username for Pi>@<IP address for PI>`
 * Once connected to the Raspberry Pi, run the install script as root, passing the install bundle as a parameter:
-  * `sudo install_CcsWeatherDataLogger.sh v1.0.0_CcsWeatherDataLogger_Install_Bundle.zip`
-  * `sudo install_CcsWeatherDataServer.sh v1.0.0_CcsWeatherDataLogger_Install_Bundle.zip`
+  * `sudo install_CcsWeatherDataLogger.sh v1.0.0_DataLogger_Install_Bundle.zip`
+  * `sudo install_CcsWeatherDataServer.sh v1.0.0_DataServer_Install_Bundle.zip`
 
 After each script runs, you should see a message indicating successful installation.
 
