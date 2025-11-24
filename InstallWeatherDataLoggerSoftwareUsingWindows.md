@@ -39,7 +39,7 @@ Once you have successfully installed an SSH client, do the following on the inst
 
 ### Copying Files to the Raspberry Pi Zero
 
-Use some version of scp (secure copy) to move files from the installation computer to the Raspberry Pi.
+Use some version of scp (secure copy) to copy files from the installation computer to the Raspberry Pi.
 
 #### Copying Files Using PuTTY
 
