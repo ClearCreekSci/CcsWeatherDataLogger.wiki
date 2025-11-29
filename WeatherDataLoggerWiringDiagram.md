@@ -5,15 +5,20 @@
 The two diagrams below indicate how the pins on the Raspberry Pi Zero should be connected to the pins on the Adafruit BME280. The first diagram shows how to connect the two boards using the Adafruit STEMMA QT/Qwiic cables. The second diagram shows how to connect the two boards using jumper wires, either female-to-female or soldered depending on whether or not you have headers soldered to the boards.
 
 ### With Adafruit STEMMA QT/Qwiic Cable
+
+Note that the Qwiic cable is keyed to only fit the socket in one direction.
+
+
+
 ```
 
                  +---------------------------------------+
                  |               BME280                  |
                  +-----+                           +-----+ 
-  |--------------+ GND | black              yellow | SCK +
-  |          +---+ VIN | red                  blue | SDI +
-  |       +--|---+ SDI | blue                  red | VIN +
-  |    +--|--|---+ SCK | yellow              black | GND +
+  |--------------+ GND |                           | SCK +
+  |          +---+ VIN |                           | SDI +
+  |       +--|---+ SDI |                           | VIN +
+  |    +--|--|---+ SCK |                           | GND +
   |    |  |  |   +-----+                           +-----+
   |    |  |  |   |                                       |
   |    |  |  |   |                                       |
