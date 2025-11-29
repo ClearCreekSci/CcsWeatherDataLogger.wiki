@@ -65,10 +65,10 @@ Note that the Qwiic cable is keyed to only fit the socket in one direction.
          +---------------------------------------+
          |               BME280                  |
          +-----+                           +-----+ 
-         + GND | black              yellow | SCK +
-         + VIN | red                  blue | SDI +
-         + SDI | blue                  red | VIN +
-         + SCK | yellow              black | GND +
+         + GND |                           | SCK +
+         + VIN |                           | SDI +
+         + SDI |                           | VIN +
+         + SCK |                           | GND +
          +-----+                           +-----+
          |                                       |
          |                                       |
