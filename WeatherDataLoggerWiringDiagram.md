@@ -57,6 +57,7 @@ Note that the Qwiic cable is keyed to only fit the socket in one direction.
                     |o 37        38 o|
                     |o 39        40 o|
                     +----------------+
+                    Raspberry Pi Header Pins
 ```
 
 
@@ -111,8 +112,7 @@ Note that the Qwiic cable is keyed to only fit the socket in one direction.
                     |o 37        38 o|
                     |o 39        40 o|
                     +----------------+
-                   Raspberry Pi Zero W or 
-                    Raspberry Pi zero2 W
+                   Raspberry Pi Header Pins
 ```
 
 <-- [Back to weather data logger electronics](https://github.com/ClearCreekSci/CcsWeatherDataLogger/tree/main/electronics)
